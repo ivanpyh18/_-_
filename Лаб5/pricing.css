@@ -1,0 +1,366 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 1192px;
+  min-height: 100vh;
+  background: #fff;
+  color: #484848;
+  font-family: Arial, Helvetica, sans-serif;
+  text-transform: uppercase;
+}
+
+.first-page {
+  min-width: 1194px;
+  padding-top: 31px;
+}
+
+.second-page {
+  min-width: 1194px;
+  padding-top: 31px;
+  background: #fff;
+}
+
+.pricing-frame {
+  position: relative;
+  width: 1114px;
+  height: 688px;
+  margin: 0 auto;
+  background: #3a4965;
+}
+
+.second-page .pricing-frame {
+  height: 609px;
+}
+
+.pricing-table {
+  width: 1140px;
+  margin: 0 auto;
+  table-layout: fixed;
+  border-collapse: collapse;
+  background: #eee;
+  border: 0;
+  outline: 0;
+  box-shadow: 0 2px 4px rgba(20, 31, 50, .32);
+  text-align: center;
+}
+
+.first-page .pricing-table,
+.second-page .pricing-table {
+  position: absolute;
+  top: 22px;
+  left: 20px;
+  margin: 0;
+  transform: scale(.934);
+  transform-origin: top left;
+}
+
+.pricing-table th,
+.pricing-table td {
+  padding: 0;
+}
+
+.pricing-table .feature-column {
+  width: 309px;
+}
+
+.pricing-first .standard-column {
+  width: 278px;
+}
+
+.pricing-first .ultimate-column {
+  width: 277px;
+}
+
+.pricing-first .premium-column {
+  width: 276px;
+}
+
+.pricing-table thead .intro {
+  background: #fafafa;
+}
+
+.pricing-table .intro span,
+.pricing-table .intro strong {
+  display: block;
+}
+
+.pricing-table .intro span {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.pricing-table .intro strong {
+  margin-top: 2px;
+  font-size: 30px;
+  line-height: 1;
+}
+
+/* Первый макет*/
+.pricing-first thead .plan-headings th {
+  height: 70px;
+  color: #fff;
+}
+
+.pricing-first thead .plan-headings .intro {
+  color: #484848;
+}
+
+.pricing-first .standard {
+  background-color: #89c331;
+}
+
+.pricing-first .ultimate {
+  background-color: #f04a56;
+}
+
+.pricing-first .premium {
+  background-color: #20807c;
+}
+
+.pricing-first .plan-headings th:not(.intro) {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.pricing-first .plan-headings .ultimate {
+  font-size: 29px !important;
+}
+
+.pricing-first .plan-prices th {
+  height: 86px;
+  background: #fafafa;
+  color: #484848;
+  font-weight: 400;
+  white-space: nowrap;
+  border-left: 1px solid #d4d4d4;
+  border-right: 1px solid #d4d4d4;
+  box-shadow: inset -3px 0 3px -2px rgba(0, 0, 0, .24);
+}
+
+.pricing-first .plan-prices th:last-child {
+  border-right: 0;
+  box-shadow: none;
+}
+
+.pricing-first .plan-prices strong {
+  font-size: 56px;
+  line-height: 1;
+}
+
+.pricing-first .plan-prices sup {
+  position: relative;
+  top: -13px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.pricing-first .plan-prices span {
+  position: relative;
+  left: -14px;
+  margin-left: 5px;
+  font-size: 17px;
+}
+
+.pricing-first tbody tr {
+  height: 69px;
+}
+
+.pricing-first tbody tr:nth-child(odd) {
+  background: #f2f2f2;
+}
+
+.pricing-first tbody tr:nth-child(even) {
+  background: #e3e3e3;
+}
+
+.pricing-first tbody th,
+.pricing-first tbody td {
+  border-right: 1px solid #d4d4d4;
+  font-size: 16px;
+  font-weight: 400;
+  box-shadow: inset -3px 0 3px -2px rgba(0, 0, 0, .24);
+}
+
+.pricing-first tbody td:last-child {
+  border-right: 0;
+  box-shadow: none;
+}
+
+.pricing-first .feature-name {
+  text-align: center;
+  white-space: nowrap;
+}
+
+.pricing-first .feature-name i {
+  width: 24px;
+  margin-right: 10px;
+  color: #929292;
+  font-size: 21px;
+  text-align: center;
+  vertical-align: -1px;
+}
+
+.pricing-first tfoot td {
+  height: 111px;
+  background: #eee;
+}
+
+.buy-button {
+  display: inline-block;
+  width: 192px;
+  height: 49px;
+  border-radius: 5px;
+  background: #484848;
+  box-shadow: inset 0 -7px #0002;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 49px;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+
+.buy-button:hover {
+  background: #333;
+  box-shadow: inset 0 -3px #0003;
+  transform: translateY(-2px);
+}
+
+.standard-button {
+  background: #89c331;
+}
+
+.ultimate-button {
+  background: #f04a56;
+}
+
+.premium-button {
+  background: #20807c;
+}
+
+.standard-button:hover {
+  background: #6ca71c;
+}
+
+.ultimate-button:hover {
+  background: #d92d40;
+}
+
+.premium-button:hover {
+  background: #176d69;
+}
+
+/* Второй макет */
+.pricing-second {
+  margin-top: 0;
+}
+
+.pricing-second .plan-column {
+  width: 198px;
+}
+
+.pricing-second thead th {
+  height: 110px;
+  background: #f2f2f2;
+  border-bottom: 2px solid #d7d7d7;
+}
+
+.pricing-second thead th:nth-child(even) {
+  background: #e3e3e3;
+}
+
+.pricing-second thead .intro {
+  background: #fafafa !important;
+  font-size: 10px;
+}
+
+.pricing-second thead th i {
+  display: block;
+  margin-bottom: 8px;
+  color: #929292;
+  font-size: 22px;
+}
+
+.pricing-second thead th strong {
+  display: block;
+  font-size: 20px;
+}
+
+.pricing-second tbody tr {
+  height: 165px;
+}
+
+.pricing-second tbody td {
+  border-top: 2px solid #d7d7d7;
+  font-size: 16px;
+  line-height: 24px;
+  box-shadow: inset 0 2px 3px -2px rgba(0, 0, 0, .24);
+}
+
+.pricing-second tbody th {
+  border-top: 2px solid #d7d7d7;
+  box-shadow: inset 0 2px 3px -2px rgba(0, 0, 0, .24);
+}
+
+.pricing-second tbody td:nth-child(even) {
+  background: #e3e3e3;
+}
+
+.pricing-second tbody td:nth-child(odd) {
+  background: #f2f2f2;
+}
+
+.pricing-second .plan-cell {
+  color: #fff;
+  text-align: center;
+}
+
+.pricing-second .plan-cell > strong {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.pricing-second .row-price {
+  display: block;
+  margin-bottom: 16px;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 34px;
+}
+
+.pricing-second .row-price sup {
+  position: relative;
+  top: -9px;
+  font-size: 17px;
+}
+
+.pricing-second .row-price small {
+  position: relative;
+  left: -4px;
+  margin-left: 5px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.pricing-second .plan-cell.standard {
+  background: #89c331;
+}
+
+.pricing-second .plan-cell.ultimate {
+  background: #f04a56;
+}
+
+.pricing-second .plan-cell.premium {
+  background: #20807c;
+}
+
+.pricing-second .plan-cell .buy-button {
+  width: 144px;
+  height: 41px;
+  line-height: 41px;
+}

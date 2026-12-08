@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Journey — Create Account</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home">JOURNEY</a>
+
+      <nav class="topbar-right">
+        <div class="icon-links">
+          <a class="icon-link" href="#calendar">
+            <span class="sprite icon-calendar"></span>
+          </a>
+          <a class="icon-link" href="#trips">
+            <span class="sprite icon-trips"></span>
+          </a>
+          <a class="icon-link" href="#explore">
+            <span class="sprite icon-compass"></span>
+          </a>
+        </div>
+        <div class="welcome">
+          Welcome, <a href="#login">Log In</a> or <a href="#signup">Sign Up</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page-main" id="signup">
+      <section class="signup-card">
+        <div class="card-heading">
+          <span class="heading-accent"></span>
+          <h1 id="signup-title">Sign Up</h1>
+          <a class="login-link" href="#login">Log In</a>
+        </div>
+
+        <div class="social-buttons">
+          <a class="social-button facebook" href="#facebook">
+            <span class="facebook-mark">f</span>
+            <span>Facebook</span>
+          </a>
+          <a class="social-button google" href="#google">
+            <span class="google-mark">G+</span>
+            <span>Google</span>
+          </a>
+        </div>
+
+        <div class="separator"><span></span><b>or</b><span></span></div>
+
+        <form action="#" method="get">
+          <div class="fields">
+            <input type="text" name="first-name" placeholder="First Name"
+                  autocomplete="given-name" required>
+            <input type="text" name="last-name" placeholder="Last Name"
+                  autocomplete="family-name" required>
+            <input type="email" name="email" placeholder="Email"
+                  autocomplete="email" required>
+            <input type="password" name="password" placeholder="Choose Password"
+                  autocomplete="new-password" required>
+            <input type="password" name="confirm-password" placeholder="Confirm Password"
+                  autocomplete="new-password" required>
+          </div>
+
+          <label class="terms">
+            <input type="checkbox" name="terms" required>
+            <span class="custom-checkbox"></span>
+            <span>Agree our <a href="#terms">Terms &amp; Conditions</a></span>
+          </label>
+
+          <button class="create-account" type="submit">Create Account</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

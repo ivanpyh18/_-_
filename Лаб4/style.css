@@ -1,0 +1,247 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: #454545;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #40352b url("journey-background.jpg") center / cover no-repeat fixed;
+}
+
+.topbar {
+  height: 55px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(0, 0, 0, .62);
+}
+
+.brand {
+  color: white;
+  font-size: 21px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: color .2s ease;
+}
+
+.brand:hover { color: #36bd82; }
+
+.topbar-right,
+.icon-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.icon-links {
+  padding-right: 25px;
+  border-right: 1px solid #ffffff30;
+}
+
+.icon-link {
+  width: 24px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-bottom: 1px solid transparent;
+  transition: border-color .2s ease;
+}
+
+.icon-link:hover { border-color: #36bd82; }
+
+.sprite {
+  display: block;
+  width: 24px;
+  height: 24px;
+  background: url("icons.svg") no-repeat;
+  background-size: 112px 24px;
+  transition: filter .2s ease;
+}
+
+.icon-calendar { background-position: 0 0; }
+.icon-trips { background-position: -44px 0; }
+.icon-compass { background-position: -88px 0; }
+
+
+.welcome { color: white; font-size: 14px; }
+
+.welcome a,
+.login-link,
+.terms a {
+  color: #36bd82;
+  text-decoration: none;
+  transition: color .2s ease;
+}
+
+.welcome a:hover,
+.login-link:hover,
+.terms a:hover {
+  color: #2fa875;
+  text-decoration: underline;
+}
+
+.page-main {
+  min-height: calc(100vh - 55px);
+  display: grid;
+  place-items: center;
+}
+
+.signup-card {
+  position: relative;
+  width: 444px;
+  padding: 22px 60px 40px;
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 4px 22px #0004;
+}
+
+.card-heading {
+  height: 28px;
+  margin-bottom: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.heading-accent {
+  position: absolute;
+  left: 0;
+  top: 29px;
+  width: 19px;
+  height: 18px;
+  background: #36bd82;
+}
+
+.card-heading h1 {
+  margin: 0;
+  font-size: 21px;
+  font-weight: normal;
+}
+
+.login-link { font-size: 14px; }
+
+.social-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.social-button {
+  width: 157px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  border-radius: 3px;
+  color: white;
+  font-size: 16px;
+  text-decoration: none;
+  transition: filter .2s;
+}
+
+.social-button:hover { filter: brightness(.9); }
+.facebook { background: #355eae; }
+.google { background: #df4936; }
+
+.facebook-mark,
+.google-mark {
+  width: 48px;
+  margin-right: 9px;
+  text-align: center;
+  border-right: 1px solid #ffffff40;
+  font-weight: bold;
+}
+
+.facebook-mark { font-size: 25px; }
+.google-mark { font-size: 19px; }
+
+.separator {
+  height: 57px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  color: #888;
+  font-size: 14px;
+}
+
+.separator span {
+  flex: 1;
+  height: 1px;
+  background: #e8e8e8;
+}
+
+.separator b { font-weight: normal; }
+
+.fields {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.fields input {
+  width: 100%;
+  height: 46px;
+  padding: 0 17px;
+  border: 1px solid #e2e2e2;
+  border-radius: 2px;
+  outline: none;
+  color: #444;
+  font: 14px Arial, sans-serif;
+  transition: box-shadow .2s ease, border-color .2s ease;
+}
+
+.fields input::placeholder { color: #b7b7b7; }
+.fields input:focus { box-shadow: 0 2px 8px #0003; }
+
+.terms {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 18px 0 24px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.terms input {
+  position: absolute;
+  opacity: 0;
+}
+
+.custom-checkbox {
+  width: 19px;
+  height: 19px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #ddd;
+  border-radius: 2px;
+  transition: background .2s ease, border-color .2s ease;
+}
+
+.terms:hover .custom-checkbox { border-color: #36bd82; }
+
+.custom-checkbox::after {
+  content: "✓";
+  color: white;
+  opacity: 0;
+  transition: opacity .15s ease;
+}
+
+.terms input:checked + .custom-checkbox {
+  border-color: #36bd82;
+  background: #36bd82;
+}
+
+.terms input:checked + .custom-checkbox::after { opacity: 1; }
+
+.create-account {
+  width: 100%;
+  height: 46px;
+  border: 0;
+  border-radius: 3px;
+  background: #36bd82;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background .2s;
+}
+
+.create-account:hover { background: #2fa875; }
